@@ -1,3 +1,1 @@
 # TheProjectInLarn
-
-The Note
